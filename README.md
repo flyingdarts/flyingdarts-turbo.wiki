@@ -1,6 +1,6 @@
-# FlyingDarts Turbo Wiki
+# Flyingdarts Turbo Wiki
 
-This is the GitHub wiki for the FlyingDarts Turbo monorepo. It contains documentation for all applications, packages, and tools in the project.
+This is the GitHub wiki for the Flyingdarts Turbo monorepo. It contains documentation for all applications, packages, and tools in the project.
 
 ## Getting Started
 

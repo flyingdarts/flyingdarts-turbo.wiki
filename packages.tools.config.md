@@ -7,7 +7,7 @@
 ---
 
 
-This package provides standardized TypeScript configurations for the FlyingDarts monorepo.
+This package provides standardized TypeScript configurations for the Flyingdarts monorepo.
 
 ## Available Configurations
 
