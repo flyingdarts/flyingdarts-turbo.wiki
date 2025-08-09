@@ -1,4 +1,4 @@
-# Flyingdarts Turbo
+# Flyingdarts
 
 > This page was automatically generated from the README file in the main repository.
 

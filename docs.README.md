@@ -7,11 +7,11 @@
 ---
 
 
-Welcome to the comprehensive documentation for the Flyingdarts Turbo monorepo. This documentation provides detailed information about all applications, packages, and tools in the Flyingdarts platform.
+Welcome to the comprehensive documentation for the Flyingdarts monorepo. This documentation provides detailed information about all applications, packages, and tools in the Flyingdarts platform.
 
 ## 🎯 Overview
 
-Flyingdarts Turbo is a comprehensive darts gaming platform built as a monorepo containing multiple applications, services, and packages. The platform provides real-time multiplayer darts gaming with social features, voice communication, and cross-platform support.
+Flyingdarts is a comprehensive darts gaming platform built as a monorepo containing multiple applications, services, and packages. The platform provides real-time multiplayer darts gaming with social features, voice communication, and cross-platform support.
 
 ## 📁 Documentation Structure
 
@@ -101,7 +101,7 @@ docs/
 
 ### System Architecture
 
-The Flyingdarts Turbo platform follows a microservices architecture with the following components:
+The Flyingdarts platform follows a microservices architecture with the following components:
 
 #### Backend Services
 
@@ -400,7 +400,7 @@ This project is licensed under the [MIT License](LICENSE). See the LICENSE file 
 
 ## 🙏 Acknowledgments
 
-- **Contributors**: All contributors to the Flyingdarts Turbo platform
+- **Contributors**: All contributors to the Flyingdarts platform
 - **Open Source**: Open source libraries and tools used
 - **Community**: The darts gaming community
 - **Users**: Platform users and their feedback

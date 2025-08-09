@@ -1,4 +1,4 @@
-# Flyingdarts Turbo Wiki
+# Flyingdarts Wiki
 
 ## Getting Started
 - [Home](Home)

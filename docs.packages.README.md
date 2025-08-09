@@ -7,7 +7,7 @@
 ---
 
 
-This directory contains all the packages in the Flyingdarts Turbo monorepo, organized by technology stack and purpose. These packages provide shared functionality, utilities, and components used across multiple applications.
+This directory contains all the packages in the Flyingdarts monorepo, organized by technology stack and purpose. These packages provide shared functionality, utilities, and components used across multiple applications.
 
 ## 📁 Directory Structure
 
