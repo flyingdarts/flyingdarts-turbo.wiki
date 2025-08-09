@@ -19,7 +19,7 @@ This is the GitHub wiki for the FlyingDarts Turbo monorepo. It contains document
 
 To contribute to this wiki:
 
-1. Clone this repository: `git clone https://github.com/your-username/flyingdarts-turbo.wiki.git`
+1. Clone this repository: `git clone https://github.com/your-username/flyingdarts.wiki.git`
 2. Make your changes
 3. Commit and push: `git add . && git commit -m "Update wiki" && git push`
 

@@ -9,7 +9,7 @@
 
 ## Overview
 
-The Flying Darts Metadata Services is a .NET 8 library that provides comprehensive metadata generation and aggregation for darts games in the Flying Darts platform. This service is responsible for creating unified, real-time views of game state by combining data from multiple sources including games, players, darts, and users.
+The Flyingdarts Metadata Services is a .NET 8 library that provides comprehensive metadata generation and aggregation for darts games in the Flyingdarts platform. This service is responsible for creating unified, real-time views of game state by combining data from multiple sources including games, players, darts, and users.
 
 The service implements a generic metadata architecture that can be extended to support different game types, with a specific implementation for X01 games. It leverages caching services for performance optimization and provides rich metadata including game progression, player statistics, and real-time game state information.
 
@@ -36,8 +36,8 @@ The service implements a generic metadata architecture that can be extended to s
 
 1. **Clone the repository** (if not already done):
    ```bash
-   git clone <repository-url>
-   cd flyingdarts-turbo
+   git clone https://github.com/flyingdarts/flyingdarts.git
+   cd flyingdarts
    ```
 
 2. **Navigate to the metadata services**:
@@ -366,9 +366,10 @@ dotnet test
 
 ## License
 
-This project is part of the Flying Darts platform and is subject to the project's licensing terms.
+This project is part of the Flyingdarts platform and is subject to the project's licensing terms.
+
 ---
 
-**Last Updated:** 2025-07-27
+**Last Updated:** 2025-08-09
 
 [← Back to Wiki Home](Home)

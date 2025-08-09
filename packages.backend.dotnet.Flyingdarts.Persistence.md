@@ -9,7 +9,7 @@
 
 ## Overview
 
-The Flying Darts Persistence is a .NET 8 NuGet package that provides comprehensive data persistence models and services for the Flying Darts gaming platform. This package contains all the core domain models, DynamoDB integration patterns, and data access abstractions needed for the darts gaming application.
+The Flyingdarts Persistence is a .NET 8 NuGet package that provides comprehensive data persistence models and services for the Flyingdarts gaming platform. This package contains all the core domain models, DynamoDB integration patterns, and data access abstractions needed for the darts gaming application.
 
 The package implements a robust data layer with AWS DynamoDB integration, featuring optimized table designs, caching services, queue management, and comprehensive domain models for games, players, darts, users, and social features. It provides a clean abstraction layer that enables efficient data operations while maintaining type safety and performance.
 
@@ -43,8 +43,8 @@ dotnet add package Flyingdarts.Persistence
 ### From Source
 1. **Clone the repository** (if not already done):
    ```bash
-   git clone <repository-url>
-   cd flyingdarts-turbo
+   git clone https://github.com/flyingdarts/flyingdarts.git
+   cd flyingdarts
    ```
 
 2. **Navigate to the persistence package**:
@@ -480,9 +480,10 @@ This is a standalone package with no internal dependencies.
 
 ## License
 
-This project is part of the Flying Darts platform and is subject to the project's licensing terms.
+This project is part of the Flyingdarts platform and is subject to the project's licensing terms.
+
 ---
 
-**Last Updated:** 2025-07-27
+**Last Updated:** 2025-08-09
 
 [← Back to Wiki Home](Home)

@@ -63,6 +63,6 @@ The API follows the same pattern as the X01 API, using:
 This API should be deployed together with the games websocket api ok
 ---
 
-**Last Updated:** 2025-07-27
+**Last Updated:** 2025-08-09
 
 [← Back to Wiki Home](Home)

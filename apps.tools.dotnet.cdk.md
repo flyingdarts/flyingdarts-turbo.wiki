@@ -21,6 +21,6 @@ It uses the [.NET Core CLI](https://docs.microsoft.com/dotnet/articles/core/) to
 * `cdk synth`        emits the synthesized CloudFormation template
 ---
 
-**Last Updated:** 2025-07-27
+**Last Updated:** 2025-08-09
 
 [← Back to Wiki Home](Home)

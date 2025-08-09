@@ -303,6 +303,6 @@ final bloc = GetIt.instance<SpeechBloc>();
 This package is part of the Flyingdarts project and follows the project's licensing terms. 
 ---
 
-**Last Updated:** 2025-07-27
+**Last Updated:** 2025-08-09
 
 [← Back to Wiki Home](Home)

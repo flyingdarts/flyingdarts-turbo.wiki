@@ -9,7 +9,7 @@
 
 ## Overview
 
-The Flying Darts App Config Prefs is a Flutter package that provides a SharedPreferences-based implementation of the configuration management system for the Flying Darts gaming platform. This package enables Flutter applications to persist and retrieve configuration data using Flutter's SharedPreferences storage with type safety and fallback support.
+The Flyingdarts App Config Prefs is a Flutter package that provides a SharedPreferences-based implementation of the configuration management system for the Flyingdarts gaming platform. This package enables Flutter applications to persist and retrieve configuration data using Flutter's SharedPreferences storage with type safety and fallback support.
 
 The package is built on top of the App Config Core package, extending its abstract configuration classes with a concrete SharedPreferences implementation. It provides a robust foundation for implementing persistent configuration storage in Flutter apps with automatic JSON serialization, caching, and fallback value support.
 
@@ -29,7 +29,7 @@ The package is built on top of the App Config Core package, extending its abstra
 ## Prerequisites
 
 - **Dart SDK**: ^3.8.1 or higher
-- **Flutter SDK**: ^3.26.0 or higher
+- **Flutter SDK**: ">=3.26.0"
 - **App Config Core**: Access to the app_config_core package
 - **SharedPreferences**: ^2.5.3 for local storage
 
@@ -38,8 +38,8 @@ The package is built on top of the App Config Core package, extending its abstra
 ### From Source
 1. **Clone the repository** (if not already done):
    ```bash
-   git clone <repository-url>
-   cd flyingdarts-turbo
+   git clone https://github.com/flyingdarts/flyingdarts.git
+   cd flyingdarts
    ```
 
 2. **Navigate to the app config prefs package**:
@@ -509,9 +509,10 @@ flutter test
 
 ## License
 
-This project is part of the Flying Darts platform and is subject to the project's licensing terms.
+This project is part of the Flyingdarts platform and is subject to the project's licensing terms.
+
 ---
 
-**Last Updated:** 2025-07-27
+**Last Updated:** 2025-08-09
 
 [← Back to Wiki Home](Home)

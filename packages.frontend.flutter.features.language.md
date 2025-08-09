@@ -9,7 +9,7 @@
 
 ## Overview
 
-The Flying Darts Language Feature is a Flutter package that provides comprehensive language and localization management for the Flying Darts gaming platform. This package enables Flutter applications to handle multiple languages, speech-to-text functionality, and user language preferences through a clean, state-managed architecture.
+The Flyingdarts Language Feature is a Flutter package that provides comprehensive language and localization management for the Flyingdarts gaming platform. This package enables Flutter applications to handle multiple languages, speech-to-text functionality, and user language preferences through a clean, state-managed architecture.
 
 The package is built using modern Flutter patterns with BLoC state management, dependency injection, and speech recognition capabilities. It provides a robust foundation for implementing multi-language support in Flutter apps with automatic language detection and user preference persistence.
 
@@ -29,7 +29,7 @@ The package is built using modern Flutter patterns with BLoC state management, d
 ## Prerequisites
 
 - **Dart SDK**: ^3.8.1 or higher
-- **Flutter SDK**: ^3.26.0 or higher
+- **Flutter SDK**: ">=3.26.0"
 - **Speech Recognition**: Device with speech recognition capabilities
 - **Dependencies**: Access to shared packages (ui, app_config_core, app_config_prefs)
 
@@ -38,8 +38,8 @@ The package is built using modern Flutter patterns with BLoC state management, d
 ### From Source
 1. **Clone the repository** (if not already done):
    ```bash
-   git clone <repository-url>
-   cd flyingdarts-turbo
+   git clone https://github.com/flyingdarts/flyingdarts.git
+   cd flyingdarts
    ```
 
 2. **Navigate to the language package**:
@@ -455,9 +455,10 @@ Widget defaultLanguageDialog(BuildContext context) {
 
 ## License
 
-This project is part of the Flying Darts platform and is subject to the project's licensing terms.
+This project is part of the Flyingdarts platform and is subject to the project's licensing terms.
+
 ---
 
-**Last Updated:** 2025-07-27
+**Last Updated:** 2025-08-09
 
 [← Back to Wiki Home](Home)

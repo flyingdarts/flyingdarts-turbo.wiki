@@ -9,7 +9,7 @@
 
 ## Overview
 
-The Flying Darts Authress Login is a Flutter package that provides comprehensive authentication integration with the [Authress](https://authress.io) authentication service. This package offers a provider-based approach with Go Router integration for seamless authentication flows in Flutter applications.
+The Flyingdarts Authress Login is a Flutter package that provides comprehensive authentication integration with the [Authress](https://authress.io) authentication service. This package offers a provider-based approach with Go Router integration for seamless authentication flows in Flutter applications.
 
 The package is built using modern Flutter patterns with dependency injection, secure token management, and comprehensive error handling. It provides a robust foundation for implementing authentication in Flutter apps with support for multiple platforms including iOS, Android, and Web.
 
@@ -29,30 +29,35 @@ The package is built using modern Flutter patterns with dependency injection, se
 ## Prerequisites
 
 - **Dart SDK**: ^3.8.1 or higher
-- **Flutter SDK**: ^3.26.0 or higher
+- **Flutter SDK**: >=3.26.0 or higher
 - **Authress Account**: Active Authress account with configured application
 - **Go Router**: ^16.0.0 for routing integration
 
 ## Installation
 
 ### From Source
+
 1. **Clone the repository** (if not already done):
+
    ```bash
-   git clone <repository-url>
-   cd flyingdarts-turbo
+   git clone https://github.com/flyingdarts/flyingdarts.git
+   cd flyingdarts
    ```
 
 2. **Navigate to the authress login package**:
+
    ```bash
    cd packages/frontend/flutter/authress/login
    ```
 
 3. **Get dependencies**:
+
    ```bash
    flutter pub get
    ```
 
 ### In Your Flutter Project
+
 Add the package to your `pubspec.yaml`:
 
 ```yaml
@@ -62,6 +67,7 @@ dependencies:
 ```
 
 Then run:
+
 ```bash
 flutter pub get
 ```
@@ -74,7 +80,7 @@ flutter pub get
 
 ```dart
 import 'package:flutter/material.dart';
-import 'package:authress_login/authress_login.dart';
+import 'package:flyingdarts_authress_login/flyingdarts_authress_login.dart';
 import 'package:go_router/go_router.dart';
 
 void main() {
@@ -320,6 +326,7 @@ class MyService {
 ### Core Components
 
 #### AuthressProvider Widget
+
 The main provider widget that manages authentication state.
 
 ```dart
@@ -335,6 +342,7 @@ class AuthressProvider extends StatefulWidget {
 ```
 
 #### AuthressConfiguration Class
+
 Configuration for the Authress service.
 
 ```dart
@@ -353,6 +361,7 @@ class AuthressConfiguration {
 ```
 
 #### AuthressRouteGuard Class
+
 Static methods for protecting routes with Go Router.
 
 ```dart
@@ -370,6 +379,7 @@ class AuthressRouteGuard {
 ```
 
 ### Context Extensions
+
 Convenient extensions for accessing auth data:
 
 ```dart
@@ -385,6 +395,7 @@ extension AuthressProviderBuilderContextExtension on BuildContext {
 ```
 
 ### Authentication States
+
 The package uses sealed classes for type-safe state management:
 
 ```dart
@@ -410,6 +421,7 @@ class AuthStateError extends AuthState {
 ### Data Models
 
 #### UserProfile
+
 Represents a user profile in the system.
 
 ```dart
@@ -425,6 +437,7 @@ class UserProfile {
 ```
 
 #### DeepLinkConfig
+
 Configuration for deep link handling.
 
 ```dart
@@ -437,6 +450,7 @@ class DeepLinkConfig {
 ## Configuration
 
 ### Environment Setup
+
 Configure different environments:
 
 ```dart
@@ -463,6 +477,7 @@ class EnvironmentConfig {
 ```
 
 ### Deep Link Configuration
+
 For production apps, configure custom URL schemes:
 
 ```dart
@@ -479,10 +494,11 @@ AuthressProvider(
 ## Development
 
 ### Project Structure
+
 ```
-authress_login/
+flyingdarts_authress_login/
 ├── lib/
-│   ├── authress_login.dart           # Main library export
+│   ├── flyingdarts_authress_login.dart           # Main library export
 │   └── src/
 │       ├── core/                     # Core functionality
 │       │   ├── auth_provider.dart    # Main provider widget
@@ -503,6 +519,7 @@ authress_login/
 ```
 
 ### Architecture Patterns
+
 - **Provider Pattern**: State management with InheritedWidget
 - **Sealed Classes**: Type-safe authentication states
 - **Extension Pattern**: Context extensions for easy access
@@ -510,12 +527,15 @@ authress_login/
 - **Service Pattern**: Authentication service abstraction
 
 ### Testing
+
 Run unit tests to ensure code quality:
+
 ```bash
 flutter test
 ```
 
 ### Code Quality
+
 - Follow Dart coding conventions
 - Use proper documentation for public APIs
 - Implement comprehensive error handling
@@ -525,6 +545,7 @@ flutter test
 ## Dependencies
 
 ### Runtime Dependencies
+
 - **flutter**: Flutter SDK
 - **go_router**: ^16.0.0 - Routing integration
 - **webview_flutter**: ^4.4.2 - In-app browser authentication
@@ -536,6 +557,7 @@ flutter test
 - **crypto**: ^3.0.3 - Cryptographic operations
 
 ### Development Dependencies
+
 - **flutter_test**: Flutter testing framework
 - **flutter_lints**: ^6.0.0 - Linting rules
 - **mockito**: ^5.4.4 - Mocking framework
@@ -546,15 +568,18 @@ flutter test
 ## Related Projects
 
 ### Backend Services
+
 - **[Friends API](../../../../backend/dotnet/friends/)**: Friend management and social features
 - **[Games API](../../../../backend/dotnet/games/)**: Game management and scoring
 - **[Auth API](../../../../backend/dotnet/auth/)**: Authentication and authorization
 
 ### Frontend Applications
+
 - **[Flutter Mobile App](../../../flyingdarts_mobile/)**: Mobile application
 - **[Angular Web App](../../../../angular/fd-app/)**: Web application
 
 ### Shared Packages
+
 - **[Core Package](../../../../backend/dotnet/Flyingdarts.Core/)**: Shared business logic
 - **[Persistence Package](../../../../backend/dotnet/Flyingdarts.Persistence/)**: Data access layer
 - **[API SDK](../../../api/sdk/)**: Flutter API client
@@ -579,7 +604,7 @@ flutter test
    - Check that you're using the correct guard methods
 
 3. **Context extensions not available**
-   - Make sure you've imported `package:authress_login/authress_login.dart`
+   - Make sure you've imported `package:flyingdarts_authress_login/flyingdarts_authress_login.dart`
    - Verify that your widget is within the provider tree
    - Check that context is properly passed down
 
@@ -599,9 +624,10 @@ flutter test
 
 ## License
 
-This project is part of the Flying Darts platform and is subject to the project's licensing terms. 
+This project is part of the Flyingdarts platform and is subject to the project's licensing terms.
+
 ---
 
-**Last Updated:** 2025-07-27
+**Last Updated:** 2025-08-09
 
 [← Back to Wiki Home](Home)

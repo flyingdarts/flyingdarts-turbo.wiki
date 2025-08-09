@@ -116,6 +116,6 @@ You can add package-specific compiler options by extending the base configuratio
 - `isolatedModules: true` - Ensures each file can be safely transpiled independently 
 ---
 
-**Last Updated:** 2025-07-27
+**Last Updated:** 2025-08-09
 
 [← Back to Wiki Home](Home)

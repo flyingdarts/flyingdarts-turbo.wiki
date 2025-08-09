@@ -63,6 +63,6 @@ bash scripts/flutter/workspace/update-build-commands.sh
 - Provides detailed output of what files are being updated 
 ---
 
-**Last Updated:** 2025-07-27
+**Last Updated:** 2025-08-09
 
 [← Back to Wiki Home](Home)
